@@ -1,0 +1,13 @@
+# Settings: https://github.com/Quinta0/github-cool-readme#settings
+user: Quinta0
+show: [summary, languages, contributions, weekly, about, downloads, repos, streaks]
+count:
+  private: true
+  orgs: true
+look:
+  style: classic
+  color: amber
+  background: none
+cards:
+  about:
+    headline: "Hi, I'm *Quinta*"
