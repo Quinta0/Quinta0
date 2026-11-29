@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      - uses: Quinta0/github-cool-readme@dcded475cb975d840e4d379ed909478000e4c238
+      - uses: Quinta0/github-cool-readme@32008c6076e27a74ab8b23be639cd021a95ebc9b
         with:
           token: ${{ secrets.CARDS_TOKEN }}
           output: ${{ runner.temp }}/cards
