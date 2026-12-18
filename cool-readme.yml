@@ -5,7 +5,7 @@ count:
   private: true
   orgs: true
 look:
-  style: classic
+  style: oled
   color: amber
   background: none
 cards:

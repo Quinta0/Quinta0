@@ -3,7 +3,7 @@ name: Update README cards
 
 on:
   schedule:
-    - cron: '17 */2 * * *'   # every 2 hours
+    - cron: '39 */2 * * *'   # every 2 hours
   workflow_dispatch:
 
 permissions:
@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      - uses: Quinta0/github-cool-readme@32008c6076e27a74ab8b23be639cd021a95ebc9b
+      - uses: Quinta0/github-cool-readme@176fd3be9e4707206914e7a9761042f0f350a559
         with:
           token: ${{ secrets.CARDS_TOKEN }}
           output: ${{ runner.temp }}/cards
