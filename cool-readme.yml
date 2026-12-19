@@ -5,9 +5,9 @@ count:
   private: true
   orgs: true
 look:
-  style: oled
-  color: amber
-  background: none
+  style: floating
+  color: blue
+  background: 05080d
 cards:
   about:
     headline: "Hi, I'm *Quinta*"
