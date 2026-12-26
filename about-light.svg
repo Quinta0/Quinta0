@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="219" viewBox="0 0 450 219" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">About</title>
+<desc id="desc">Hi, I&#39;m Quinta</desc>
+<style>
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x="0.5" y="0.5" width="449" height="218" rx="8" fill="#05080d"/>
+
+<defs><clipPath id="bregion"><rect x="0" y="45" width="450" height="168"/></clipPath></defs>
+<path d="M16.5 10.5h7.5M31.5 10.5h10.5M52.5 10.5h7.5M67.5 10.5v16.5M79.5 10.5v16.5M85.5 10.5h13.5M13.5 13.5v4.5M25.5 13.5v4.5M31.5 13.5v4.5M43.5 13.5v4.5M49.5 13.5v13.5M61.5 13.5v13.5M91.5 13.5v16.5M13.5 19.5h13.5M31.5 19.5h10.5M13.5 22.5v7.5M25.5 22.5v7.5M31.5 22.5v4.5M43.5 22.5v4.5M31.5 28.5h10.5M52.5 28.5h7.5M70.5 28.5h7.5" fill="none" stroke="#4da3ff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0 3" stroke-opacity="0.55"/>
+<g clip-path="url(#bregion)">
+<g><path d="M13.5 112.5v7.5M25.5 112.5v7.5M34.5 112.5h7.5M73.5 112.5h7.5M88.5 112.5v4.5M94.5 112.5h1.5M106.5 112.5h1.5M37.5 115.5v13.5M76.5 115.5v13.5M94.5 115.5h4.5M103.5 115.5h4.5M94.5 118.5v13.5M100.5 118.5v4.5M106.5 118.5v13.5M13.5 121.5h13.5M13.5 124.5v7.5M25.5 124.5v7.5M52.5 124.5v4.5M34.5 130.5h7.5M49.5 130.5h1.5M73.5 130.5h7.5" fill="none" stroke="#4da3ff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0 3" stroke-opacity="0.55"/><path d="M127.5 112.5h7.5M142.5 112.5v16.5M154.5 112.5v16.5M163.5 112.5h7.5M178.5 112.5v4.5M190.5 112.5v10.5M196.5 112.5h13.5M217.5 112.5h7.5M124.5 115.5v13.5M136.5 115.5v10.5M166.5 115.5v13.5M202.5 115.5v16.5M214.5 115.5v4.5M226.5 115.5v4.5M178.5 118.5h4.5M178.5 121.5v10.5M184.5 121.5h1.5M214.5 121.5h13.5M130.5 124.5h1.5M187.5 124.5h4.5M214.5 124.5v7.5M226.5 124.5v7.5M133.5 127.5h1.5M190.5 127.5v4.5M127.5 130.5h4.5M136.5 130.5h1.5M145.5 130.5h7.5M163.5 130.5h7.5" fill="none" stroke="#4da3ff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0 3"/></g>
+
+</g>
+</svg>
